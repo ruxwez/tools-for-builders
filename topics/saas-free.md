@@ -44,4 +44,5 @@
 - [Pic2Vector](https://pic2vector.com/) - Converts PNG, JPG and WebP images to SVG in the browser with WebAssembly, no signup. (🆓 Free | ☁️ SaaS)
 - [Shots](https://shots.so/) - Quick mockups, animated templates and device previews. (🆓 Free | ☁️ SaaS)
 - [Squoosh](https://squoosh.app/) - Image compression and optimization tool that runs locally in the browser. (🆓 Free | 🐧 Open Source)
+- [SpokesX Video Tools](https://www.spokesx.com/tools) - Browser-only video preflight calculators and validators for 9:16 mobile safe zones, WebVTT/SRT caption readability, 8-market script localization expansion, and ad ROAS with local CSV/JSON export and no signup. (🆓 Free | ☁️ SaaS)
 - [UploadThing](https://uploadthing.com/) - File uploads for modern web apps. (🌗 Freemium | 🐧 Open Source)

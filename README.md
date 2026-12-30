@@ -17,7 +17,7 @@ The collection is organized by categories to keep things tidy.
 - **[Self-Hosted & Open Source](topics/self-hosted.md)**
   - Software you can host on your own servers.
 - **[SaaS with Free Tiers](topics/saas-free.md)**
-  - Services that offer great value for free.
+  - Hosting, databases, monitoring, media processing and [software discovery](topics/saas-free.md#software-discovery).
 - **[Productivity & Tools](topics/productivity.md)**
   - Note-taking, design, prototyping, and daily drivers.
 - **[Career & Growth](topics/career.md)**

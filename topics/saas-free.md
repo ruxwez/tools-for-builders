@@ -45,3 +45,7 @@
 - [Shots](https://shots.so/) - Quick mockups, animated templates and device previews. (🆓 Free | ☁️ SaaS)
 - [Squoosh](https://squoosh.app/) - Image compression and optimization tool that runs locally in the browser. (🆓 Free | 🐧 Open Source)
 - [UploadThing](https://uploadthing.com/) - File uploads for modern web apps. (🌗 Freemium | 🐧 Open Source)
+
+## Software Discovery
+
+- [Altworthy MCP](https://altworthy.com/agents) - Find alternatives to Big Tech apps and compare ownership, pricing and licences from an MCP client. (🆓 Free | ☁️ SaaS)
